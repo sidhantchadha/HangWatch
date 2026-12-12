@@ -75,6 +75,8 @@ iOS 16+ or macOS 13+, Swift 5.9+. No third-party dependencies.
 swift test
 ```
 
+Or open `HangWatch.xcodeproj` in Xcode; the project and the Swift package share the same Sources and Tests folders.
+
 Detector state machine (fast pong, exact stall duration, early warning
 once per stall, breadcrumb attachment, recovery), recorder statistics,
 breadcrumb lookup, and frame math are covered.
